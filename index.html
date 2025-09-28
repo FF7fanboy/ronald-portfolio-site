@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ronald Liggins | QA Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="home">
+    <h1>Ronald Liggins</h1>
+    <p>Quality Assurance Tester | Game Industry Specialist</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <h3>Professional Summary</h3>
+      <p>I’m a passionate QA tester with over 3 years in the gaming industry, having contributed to major releases like <strong>Destiny 2: Lightfall</strong> and <strong>The Final Shape</strong>. I specialize in manual testing, cross-platform verification, and audio QA using <strong>Wwise</strong>.</p>
+
+      <h3>Key Strengths</h3>
+      <ul>
+        <li>Detailed-oriented and methodical in identifying and documenting bugs</li>
+        <li>Strong communicator and collaborator across dev and audio teams</li>
+        <li>Experienced in Agile/Scrum environments</li>
+      </ul>
+
+      <h3>Tools & Technologies</h3>
+      <ul>
+        <li>Wwise, Jira, TestRail, Unity, Unreal Engine</li>
+        <li>Platforms: PlayStation, Xbox, PC, Cloud</li>
+      </ul>
+
+      <h3>Certifications</h3>
+      <ul>
+        <li>ISTQB Certified Tester Foundation Level (CTFL)</li>
+        <li>CT-GaMe: Certified Tester Game Testing</li>
+        <li>Certified ScrumMaster (CSM)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div>
+        <h4>Testing & QA</h4>
+        <ul>
+          <li>Manual & Exploratory Testing</li>
+          <li>Cross-Platform QA (PlayStation, Xbox, PC, Cloud)</li>
+          <li>Regression & Progression Testing</li>
+          <li>Bug Reporting & Triage</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Tools & Technologies</h4>
+        <ul>
+          <li>Wwise (Audio QA)</li>
+          <li>Jira, TestRail</li>
+          <li>Unreal Engine, Unity</li>
+          <li>SDK Testing (Consoles & PC)</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Certifications</h4>
+        <ul>
+          <li>CTFL – Certified Tester Foundation Level</li>
+          <li>CT-GaMe – Certified Game Tester</li>
+          <li>Certified ScrumMaster (CSM)</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Soft Skills</h4>
+        <ul>
+          <li>Strong Communication & Team Collaboration</li>
+          <li>Attention to Detail</li>
+          <li>Agile/Scrum Experience</li>
+          <li>Problem Solving & Critical Thinking</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Destiny 2 – Lightfall & The Final Shape (Bungie)</h3>
+      <ul>
+        <li><strong>Role:</strong> QA Tester (Contract)</li>
+        <li><strong>Focus Areas:</strong> Cross-platform functionality, progression testing, audio QA with Wwise</li>
+        <li><strong>Tools Used:</strong> Jira, Wwise, TestRail</li>
+        <li><strong>Platform Coverage:</strong> PlayStation, Xbox, PC, Cloud</li>
+      </ul>
+      <a href="https://youtu.be/TwujSQaViWM?si=njHPVsQSztcxRN90" target="_blank" class="button-link">Watch Lightfall on YouTube</a>
+      <a href="https://youtu.be/TwujSQaViWM?si=njHPVsQSztcxRN90" target="_blank" class="button-link">Watch The Final Shape on YouTube</a>
+    </div>
+
+    <div class="card">
+      <h3>Capstone Project: The Awakening (Full Sail University)</h3>
+      <ul>
+        <li><strong>Role:</strong> QA Lead</li>
+        <li><strong>Responsibilities:</strong> End-to-end test planning, bug tracking, usability feedback implementation</li>
+        <li><strong>Collaboration:</strong> Worked closely with student developers and artists</li>
+        <li><strong>Testing Methods:</strong> Manual testing, playtesting, exploratory testing</li>
+      </ul>
+      <a href="https://youtu.be/_nbCrXQVNt8?si=pNuh8YEtw6Lv-zjE" target="_blank" class="button-link">Watch The Awakening</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you're interested in collaborating or want to learn more about my QA work, feel free to reach out:</p>
+    <div class="contact-links">
+      <a href="mailto:religgins@alumni.fullsail.edu" class="button-link">Email Me</a>
+      <a href="https://www.linkedin.com/in/ronald-liggins-6990a4137" target="_blank" class="button-link">LinkedIn</a>
+      <a href="tel:+19547891399" class="button-link">Call Me</a>
+      <a href="Ronald_Liggins_Resume.pdf" download class="button-link">Download Resume</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ronald Liggins</p>
+  </footer>
+
+  <script>
+    // Fade-in sections on scroll
+    const sections = document.querySelectorAll("section");
+    const options = {
+      threshold: 0.1
+    };
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
